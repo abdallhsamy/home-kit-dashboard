@@ -80,6 +80,15 @@ nuxt.config.ts               # Nuxt config (Tailwind via @tailwindcss/vite)
 - `WeatherWidget.vue` - Current conditions, forecast, UV, wind
 - `NotificationsPanel.vue` - Teleported overlay with list, badges, dismiss/read
 
+## Live Demo & Repository
+- Live Demo: `https://home-kit-dashboard.netlify.app/`
+- Repository: `https://github.com/abdallhsamy/home-kit-dashboard`
+
+## Credits
+- UI and Engineering: **Abdallah Samy**  
+  LinkedIn: `https://www.linkedin.com/in/abdallah-samy/`  
+  GitHub: `https://github.com/abdallhsamy`
+
 ## Styling
 - Tailwind v4 enabled via `@tailwindcss/vite` (configured in `nuxt.config.ts`)
 - Global styles in `app/assets/css/main.css`:
@@ -94,9 +103,16 @@ nuxt.config.ts               # Nuxt config (Tailwind via @tailwindcss/vite)
 - Extend Tailwind classes directly in templates
 - Replace demo data (arrays/reactive state) with your APIs/devices
 
-## Notes
-- This project currently uses in-memory demo data for interactions and visuals.
-- Replace emit handlers and state with real APIs (Home Assistant, MQTT, ESPHome, etc.) to integrate with your devices.
+## Contributing
+Contributions are welcome! Feel free to open issues and pull requests for fixes, improvements, and new components.
 
 ## License
-This project is provided as-is for personal and educational use.
+MIT License
+
+Copyright (c) 2025 Abdallah Samy
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

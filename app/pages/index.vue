@@ -265,6 +265,19 @@
         </div>
       </div>
     </main>
+    <!-- Credit Badge -->
+    <div class="fixed bottom-4 right-4 z-[9998]">
+      <a
+        href="https://www.linkedin.com/in/abdallah-samy/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="group inline-flex items-center gap-2 px-3 py-2 rounded-xl text-xs font-medium backdrop-blur-sm bg-white/10 hover:bg-white/20 border border-white/20 text-white transition"
+        title="Design by Abdallah Samy"
+      >
+        <span class="opacity-80 group-hover:opacity-100 transition">Design by</span>
+        <span class="font-semibold">Abdallah Samy</span>
+      </a>
+    </div>
   </div>
 </template>
 
